@@ -3877,5 +3877,325 @@
       "positif": "🎨",
       "passer": "🌫️"
     }
+  },
+  {
+    "id": "Q603870",
+    "sujet": "Nicolas Schöffer",
+    "domaine": "INGENIERIE",
+    "theme": "Découverte INGENIERIE",
+    "fait_texte": "Nicolas Schöffer (Schöffer Miklós), né le 6 septembre 1912 à Kalocsa en Hongrie, et mort le 8 janvier 1992 dans le 18e arrondissement de Paris, est un sculpteur et plasticien français d'origine hongroise. Après un doctorat de droit et des cours de peinture aux Beaux-Arts de Budapest, il s'installe en 1936 à Paris, où il vit jusqu'à sa mort à 79 ans.",
+    "categories_wikipedia": [
+      {
+        "ns": 14,
+        "title": "Catégorie:Académie des beaux-arts (France)"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article de Wikipédia avec notice d'autorité"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2 avec la charte artiste"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant une Infobox"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article à illustrer Biographie"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Artiste contemporain français"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Artiste contemporain hongrois"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Artiste du Op art"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Catégorie Commons avec lien local identique sur Wikidata"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès dans le 18e arrondissement de Paris"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès en janvier 1992"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès à 79 ans"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance en Hongrie"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance en septembre 1912"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases externes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives au spectacle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives aux beaux-arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la musique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des dictionnaires ou encyclopédies généralistes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P106"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1138"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1296"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P136"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1367"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1417"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1559"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P166"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1801"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1875"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P19"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1953"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1988"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P20"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2031"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2032"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2174"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P245"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P27"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2843"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3219"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3222"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3365"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P434"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4399"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4432"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P463"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5019"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5363"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P569"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P570"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P650"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P7305"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P742"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P7902"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P7982"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P800"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P8406"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P8974"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Plasticien français contemporain"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Plasticien hongrois contemporain"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Art contemporain/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Arts/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Biographie/Articles liés/Culture et arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Biographie/Articles liés/Peinture"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Culture/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Europe/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Hongrie/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Peinture/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Sculpture/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Sculpteur français du XXe siècle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Sculpteur hongrois"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:Article biographique"
+      }
+    ],
+    "source_nom": "Wikipédia",
+    "source_url": "https://fr.wikipedia.org/wiki/Nicolas_Sch%C3%B6ffer",
+    "sources": [
+      {
+        "nom": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_Sch%C3%B6ffer"
+      },
+      {
+        "nom": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Nicolas-Schoffer",
+        "extrait": "Source externe référencée par Wikipédia."
+      }
+    ],
+    "localisation": "Kalocsa en Hongrie",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Villa_des_Arts_Nicolas_Sch%C3%B6ffer.jpg/960px-Villa_des_Arts_Nicolas_Sch%C3%B6ffer.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "emojis": {
+      "positif": "⚙️",
+      "passer": "🔧"
+    }
   }
 ]
