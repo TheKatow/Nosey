@@ -4389,5 +4389,385 @@
       "positif": "👑",
       "passer": "📏"
     }
+  },
+  {
+    "id": "Q281411",
+    "sujet": "André Franquin",
+    "domaine": "CULTURE",
+    "theme": "Découverte HISTOIRE",
+    "fait_texte": "André Franquin, né le 3 janvier 1924 à Etterbeek (Belgique) et mort le 5 janvier 1997 à Saint-Laurent-du-Var (Alpes-Maritimes, France), est un auteur belge francophone de bande dessinée, principalement connu pour les séries Spirou et Fantasio, Gaston, Modeste et Pompon et les Idées noires ; il est aussi le créateur du Marsupilami, animal imaginaire.",
+    "categories_wikipedia": [
+      {
+        "ns": 14,
+        "title": "Catégorie:André Franquin"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Antimilitariste belge"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article de Wikipédia avec notice d'autorité"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article labellisé"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2 avec la charte bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant une Infobox"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article à référence nécessaire"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur belge de bande dessinée du XXIe siècle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur belge de bande dessinée du XXe siècle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur de Spirou et Fantasio"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur publié par les éditions Le Lombard"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Bon article"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Catégorie Commons avec lien local identique sur Wikidata"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Collaborateur belge de Fluide glacial"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Collaborateur belge de Spirou"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Collaborateur belge du Journal de Tintin"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Dessinateur belge de bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès en janvier 1997"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès à 73 ans"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Décès à Saint-Laurent-du-Var"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du grand prix de la ville d'Angoulême"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Adamson du meilleur auteur international"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Max et Moritz exceptionnel pour une œuvre remarquable"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Mort d'une crise cardiaque"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance en janvier 1924"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance à Etterbeek"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases externes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives au spectacle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives aux beaux-arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à l'audiovisuel"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la recherche"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à plusieurs domaines"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des dictionnaires ou encyclopédies généralistes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P106"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P10780"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P108"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P109"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1266"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1296"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P135"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P136"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1477"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P166"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P18"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1801"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P19"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1977"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1988"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P20"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P27"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2732"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3219"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3222"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P345"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3980"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4342"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4432"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4985"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5019"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5035"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5491"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5562"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5619"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P569"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P570"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5905"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P6058"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P650"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P6578"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P69"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P737"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P7902"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P800"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P8313"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Personnalité belge incinérée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Arts/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Bande dessinée/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Bande dessinée francophone/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Belgique/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Biographie/Articles liés/Culture et arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Culture/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Europe/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Humour/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Spirou/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:Article biographique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Éponyme d'un objet céleste"
+      }
+    ],
+    "source_nom": "Wikipédia",
+    "source_url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Franquin",
+    "sources": [
+      {
+        "nom": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Franquin"
+      },
+      {
+        "nom": "Bibliothèque nationale de France",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb119034716",
+        "extrait": "Source externe référencée par Wikipédia."
+      }
+    ],
+    "localisation": "Etterbeek",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Andr%C3%A9_Franquin%2C_tekenaar_strip_Guust_Flater%2C_1979_-_19.jpg/960px-Andr%C3%A9_Franquin%2C_tekenaar_strip_Guust_Flater%2C_1979_-_19.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "emojis": {
+      "positif": "🎨",
+      "passer": "🌫️"
+    }
   }
 ]
