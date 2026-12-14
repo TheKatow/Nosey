@@ -5217,5 +5217,97 @@
       "positif": "🌋",
       "passer": "🌪️"
     }
+  },
+  {
+    "id": "Q2583524",
+    "sujet": "Dorothy Gale",
+    "domaine": "SUPERLATIFS",
+    "theme": "Découverte RECORDS",
+    "fait_texte": "Elle apparaît dès son premier roman, The Wonderful Wizard of Oz (1900), et réapparaît dans nombre de ses suites. Dorothy est aussi interprétée dans la série Once Upon a Time par Teri Reeves dans la saison 5 avec Toto (épisodes 16 et 18 : personnages récurrents), elle est aussi interprétée en enfant par Matreya Scarrwener dans la saison 3 (épisode 20) et par Fairuza Balk dans Oz, un monde extraordinaire.",
+    "categories_wikipedia": [
+      {
+        "ns": 14,
+        "title": "Catégorie:Article de Wikipédia avec notice d'autorité"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Personnage (fiction)"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant une Infobox"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Catégorie Commons avec lien local identique sur Wikidata"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Orphelin de fiction"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases externes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives aux beaux-arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des dictionnaires ou encyclopédies généralistes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1417"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P245"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5905"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Personnage de fiction du Kansas"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Personnage du pays d'Oz"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Fantasy et fantastique/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Princesse de fiction"
+      }
+    ],
+    "source_nom": "Wikipédia",
+    "source_url": "https://fr.wikipedia.org/wiki/Dorothy_Gale",
+    "sources": [
+      {
+        "nom": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Dorothy_Gale"
+      },
+      {
+        "nom": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Dorothy",
+        "extrait": "Source externe référencée par Wikipédia."
+      }
+    ],
+    "localisation": "nombre de ses suites",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dorothy_Gale_with_silver_shoes.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "emojis": {
+      "positif": "👑",
+      "passer": "📏"
+    }
   }
 ]
