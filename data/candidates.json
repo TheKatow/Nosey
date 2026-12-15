@@ -1,1 +1,154 @@
-[]
+[
+  {
+    "id": "Q419247",
+    "sujet": "Mont Akita-Komagatake",
+    "domaine": "PHENOMENES_NATURELS",
+    "theme": "Découverte NATURE",
+    "fait_texte": "L'Akita-Komagatake (秋田駒ヶ岳) est un stratovolcan situé à 10 km à l'ouest du lac Tazawa, près de la limite entre les préfectures d'Akita et Iwate sur l'île de Honshū au Japon. La dernière éruption du volcan s'est produite le 18 septembre 1970 et a duré jusqu'au 25 janvier 1971.",
+    "categories_wikipedia": [
+      {
+        "ns": 14,
+        "title": "Catégorie:Article géolocalisé au Japon"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article géolocalisé sur Terre"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant une Infobox"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Catégorie Commons avec lien local différent sur Wikidata"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Montagne dans la préfecture d'Akita"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page avec des cartes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases externes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la géographie"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des dictionnaires ou encyclopédies généralistes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1417"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1886"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4708"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant le modèle Autorité inactif"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Parc national de Towada-Hachimantai"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Asie/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Géographie/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Géologie/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Japon/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Montagne/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Préfecture d'Akita/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Sciences/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Sciences de la Terre et de l'Univers/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Volcanisme/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Semboku"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Sommet au Japon"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Volcan actif"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Volcan dans la préfecture d'Akita"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Volcan de subduction"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:ébauche Japon"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:ébauche montagne"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:ébauche volcanisme"
+      }
+    ],
+    "source_nom": "Wikipédia",
+    "source_url": "https://fr.wikipedia.org/wiki/Mont_Akita-Komagatake",
+    "sources": [
+      {
+        "nom": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Mont_Akita-Komagatake"
+      },
+      {
+        "nom": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Mount-Komaga",
+        "extrait": "Source externe référencée par Wikipédia."
+      }
+    ],
+    "localisation": "l'ouest du la",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mount_Akita-Komagatake_seen_from_Lake_Tazawa_20210213.jpg/960px-Mount_Akita-Komagatake_seen_from_Lake_Tazawa_20210213.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "emojis": {
+      "positif": "🌋",
+      "passer": "🌪️"
+    }
+  }
+]
