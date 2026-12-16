@@ -5461,5 +5461,513 @@
       "positif": "🌋",
       "passer": "🌪️"
     }
+  },
+  {
+    "id": "Q205739",
+    "sujet": "Alan Moore",
+    "domaine": "SUPERLATIFS",
+    "theme": "Découverte RECORDS",
+    "fait_texte": "Alan Moore [ˈælən mʊə(ɹ)], né le 18 novembre 1953 à Northampton, est un scénariste de bande dessinée et écrivain britannique principalement connu pour ses comics Watchmen, V pour Vendetta et From Hell. Célèbre pour avoir rendu, dans les années 1980, les comics plus mûrs et plus littéraires, il a également beaucoup apporté à la forme du médium par des effets de mise en page inédits jusqu'alors.",
+    "categories_wikipedia": [
+      {
+        "ns": 14,
+        "title": "Catégorie:Anarchiste britannique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article avec une section vide ou incomplète"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article contenant un appel à traduction en anglais"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article contenant un lien mort"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article de Wikipédia avec notice d'autorité"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant l'infobox Biographie2 avec la charte bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article utilisant une Infobox"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Article à référence nécessaire"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur de roman graphique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Auteur libertaire"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Bon article en japonais"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Catégorie Commons avec lien local identique sur Wikidata"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Infobox avec une légende automatique à partir de la date de l'image"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du grand prix de la critique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Adamson du meilleur auteur international"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Bram-Stoker du meilleur roman graphique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Bram-Stoker grand maître"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner de la meilleure anthologie"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner de la meilleure histoire à suivre"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner de la meilleure mini-série"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner de la meilleure nouvelle série"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner de la meilleure série"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner du meilleur auteur"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner du meilleur numéro ou one-shot"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner du meilleur recueil"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Eisner du meilleur scénariste"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Harvey de la meilleure maquette"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Harvey de la meilleure série"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Harvey du meilleur album non inédit"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Harvey du meilleur scénariste"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Harvey du meilleur épisode ou de la meilleure histoire"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Haxtur de la meilleure histoire longue"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Haxtur du meilleur scénario"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Hugo"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Ignatz de la meilleure histoire"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Ignatz du meilleur roman graphique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Inkpot"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Jack-Kirby"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Max et Moritz de la meilleure bande dessinée internationale"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Max et Moritz du meilleur scénariste international"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Max et Moritz exceptionnel pour une œuvre remarquable"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Micheluzzi de la meilleure bande dessinée étrangère"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Sproing de la meilleure bande dessinée étrangère"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix Urhunden du meilleur album étranger"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Lauréat du prix du meilleur album du festival d'Angoulême"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Membre du temple de la renommée Will Eisner"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance en novembre 1953"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Naissance à Northampton"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases externes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives aux beaux-arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à l'audiovisuel"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la bande dessinée"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la littérature"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la musique"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à la recherche"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des bases relatives à plusieurs domaines"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page pointant vers des dictionnaires ou encyclopédies généralistes"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P106"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P10780"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1142"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1233"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1266"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1284"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P136"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1417"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1559"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P166"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1728"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P18"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1816"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P19"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P1953"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2019"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P26"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2639"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P27"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P2732"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3192"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3204"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3222"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P345"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P3478"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P40"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P434"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4342"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4432"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P4985"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5035"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5340"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5357"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5404"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5491"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5562"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5570"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P569"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5905"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P5917"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P650"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P737"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P742"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P7902"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Page utilisant P800"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Personnalité végétarienne"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Anarchisme/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Arts/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Bande dessinée/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Biographie/Articles liés/Culture et arts"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Comics/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Culture américaine/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Europe/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Littérature/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Littérature britannique/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Royaume-Uni/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:Science-fiction/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Portail:États-Unis/Articles liés"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Romancier britannique du XXIe siècle"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Scénariste britannique de comic book"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Scénariste de bande dessinée de science-fiction"
+      },
+      {
+        "ns": 14,
+        "title": "Catégorie:Wikipédia:Article biographique"
+      }
+    ],
+    "source_nom": "Wikipédia",
+    "source_url": "https://fr.wikipedia.org/wiki/Alan_Moore",
+    "sources": [
+      {
+        "nom": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Moore"
+      },
+      {
+        "nom": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Alan-Moore",
+        "extrait": "Source externe référencée par Wikipédia."
+      }
+    ],
+    "localisation": "Northampton",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Alan_Moore_%282%29.jpg/960px-Alan_Moore_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "emojis": {
+      "positif": "👑",
+      "passer": "📏"
+    }
   }
 ]
